@@ -1,6 +1,4 @@
-# Ad Soyad: [Adınız Soyadınız]
-# Numara: [Öğrenci Numaranız]
-# Tarih: 2026-12-13
+
 # Açıklama: Görev 3 - Sihirli Kare Denetimi ve Siyam Yöntemiyle Üretimi
 
 

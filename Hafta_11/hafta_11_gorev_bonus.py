@@ -1,6 +1,4 @@
-# Ad Soyad: [Adınız Soyadınız]
-# Numara: [Öğrenci Numaranız]
-# Tarih: 2026-12-13
+
 # Açıklama: Bonus - Tkinter ile 3x3 Düğmeli XOX Oyunu
 
 import tkinter as tk
